@@ -1,0 +1,7 @@
+#env
+*.env
+
+langchain
+.langchain/
+__pycache__/
+*.pyc
